@@ -17,6 +17,8 @@ env/
 .env.*
 instance/
 *.log
+cookies.txt
+scratch/
 
 # -----------------------------
 # Database
