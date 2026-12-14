@@ -54,6 +54,7 @@ backend/storage/
 *.jpeg
 *.png
 !frontend/public/hero-security.jpg
+!docs/screenshots/*.png
 calib_diag_*
 *_calibration_diagnostic.jpg
 
